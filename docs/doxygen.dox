@@ -14,6 +14,12 @@
 
 - @ref mirs_msgs_3 "srv/SimpleCommand.srv"
 
+- @ref mirs_msgs_4 "msg/CleaningSchedule.msg"
+
+- @ref mirs_msgs_5 "srv/ManageCleaningSchedule.srv"
+
+- @ref mirs_msgs_6 "srv/StartScheduledCleaning.srv"
+
 */
 
 /** @page mirs_msgs_0 msg/BasicParam.msg
@@ -42,4 +48,25 @@ ROS 2で受け渡すデータの型と項目を定義する。区切り行は要
 ROS 2で受け渡すデータの型と項目を定義する。区切り行は要求・応答などの境界を表す。
 
 @verbinclude srv/SimpleCommand.srv
+*/
+
+/** @page mirs_msgs_4 msg/CleaningSchedule.msg
+
+週次予約の時刻、地図、清掃範囲を定義する。
+
+@verbinclude msg/CleaningSchedule.msg
+*/
+
+/** @page mirs_msgs_5 srv/ManageCleaningSchedule.srv
+
+予約の取得・登録・削除と競合応答を定義する。
+
+@verbinclude srv/ManageCleaningSchedule.srv
+*/
+
+/** @page mirs_msgs_6 srv/StartScheduledCleaning.srv
+
+走行受付に渡す清掃範囲・開始期限と応答を定義する。
+
+@verbinclude srv/StartScheduledCleaning.srv
 */
