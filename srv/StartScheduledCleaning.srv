@@ -1,0 +1,8 @@
+# 予約時刻に範囲を引き渡す。サービス成功は走行要求の受付を示す。
+string execution_id
+string map_revision
+builtin_interfaces/Time deadline   # PCシステム時計での開始期限
+geometry_msgs/PolygonStamped zone  # 清掃範囲 [m]
+---
+bool accepted
+string reason

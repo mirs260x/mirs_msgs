@@ -1,0 +1,72 @@
+/** @mainpage mirs_msgs
+
+機体の制御パラメータと指令をROS 2で受け渡すためのメッセージ・サービスの型を定める。
+
+各ファイルの説明からソースと宣言を参照できる。C/C++・Arduino・Python・JavaはDoxygenで解析する。Dart・Kotlin・ROS型定義・シェルはソース掲載ページを使う。コメントのない関数も一覧に含むが、その動作が説明済みという意味ではない。
+
+@section source_list ファイル一覧
+
+- @ref mirs_msgs_0 "msg/BasicParam.msg"
+
+- @ref mirs_msgs_1 "srv/BasicCommand.srv"
+
+- @ref mirs_msgs_2 "srv/ParameterUpdate.srv"
+
+- @ref mirs_msgs_3 "srv/SimpleCommand.srv"
+
+- @ref mirs_msgs_4 "msg/CleaningSchedule.msg"
+
+- @ref mirs_msgs_5 "srv/ManageCleaningSchedule.srv"
+
+- @ref mirs_msgs_6 "srv/StartScheduledCleaning.srv"
+
+*/
+
+/** @page mirs_msgs_0 msg/BasicParam.msg
+
+ROS 2で受け渡すデータの型と項目を定義する。区切り行は要求・応答などの境界を表す。
+
+@verbinclude msg/BasicParam.msg
+*/
+
+/** @page mirs_msgs_1 srv/BasicCommand.srv
+
+ROS 2で受け渡すデータの型と項目を定義する。区切り行は要求・応答などの境界を表す。
+
+@verbinclude srv/BasicCommand.srv
+*/
+
+/** @page mirs_msgs_2 srv/ParameterUpdate.srv
+
+ROS 2で受け渡すデータの型と項目を定義する。区切り行は要求・応答などの境界を表す。
+
+@verbinclude srv/ParameterUpdate.srv
+*/
+
+/** @page mirs_msgs_3 srv/SimpleCommand.srv
+
+ROS 2で受け渡すデータの型と項目を定義する。区切り行は要求・応答などの境界を表す。
+
+@verbinclude srv/SimpleCommand.srv
+*/
+
+/** @page mirs_msgs_4 msg/CleaningSchedule.msg
+
+週次予約の時刻、地図、清掃範囲を定義する。
+
+@verbinclude msg/CleaningSchedule.msg
+*/
+
+/** @page mirs_msgs_5 srv/ManageCleaningSchedule.srv
+
+予約の取得・登録・削除と競合応答を定義する。
+
+@verbinclude srv/ManageCleaningSchedule.srv
+*/
+
+/** @page mirs_msgs_6 srv/StartScheduledCleaning.srv
+
+走行受付に渡す清掃範囲・開始期限と応答を定義する。
+
+@verbinclude srv/StartScheduledCleaning.srv
+*/

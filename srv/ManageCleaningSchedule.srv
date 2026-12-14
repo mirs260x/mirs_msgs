@@ -1,0 +1,23 @@
+# ID順の一覧取得とID別の条件付き更新。削除記録を含め最大32件。
+uint8 GET=0
+uint8 SET=1
+uint8 DELETE=2
+uint8 operation                    # GET、SET、DELETE
+uint8 index                        # GETの取得位置（0始まり）
+uint64 new_revision                # 変更後の更新番号（期待値より大きい値）
+uint64 expected_revision           # 最後に確認した更新番号。新規は0
+mirs_msgs/CleaningSchedule schedule
+---
+uint8 OK=0
+uint8 CONFLICT=1
+uint8 INVALID=2
+uint8 UNAVAILABLE=3
+uint8 status
+uint64 revision
+uint8 count                        # 削除記録を含む総数
+bool exists                        # 予約が有効または無効で存在。削除済みはfalse
+mirs_msgs/CleaningSchedule schedule
+string map_revision                # 現在の地図。未受信時は空文字列
+string next_run                    # ISO 8601形式
+string last_result                 # 直近の予定時刻と受付結果
+uint8[] upcoming_days              # next_runの地方日付からの実行日 [日]。0..6の昇順
